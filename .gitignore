@@ -1,0 +1,54 @@
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Raw and processed datasets
+data/raw/
+data/keypoints/
+data/processed/
+
+# Dataset archives and videos
+*.zip
+*.MOV
+*.mov
+*.mp4
+*.avi
+
+# Trained model weights and checkpoints
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Training logs and experiment outputs
+runs/
+logs/
+wandb/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE settings
+.vscode/
+.idea/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
