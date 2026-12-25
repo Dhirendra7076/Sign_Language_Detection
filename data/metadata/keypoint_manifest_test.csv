@@ -1,0 +1,2 @@
+video_path,filename,category,label,class_folder,class_key,class_id,keypoint_path,num_frames,feature_dim,fps,pose_detection_rate,face_detection_rate,left_hand_detection_rate,right_hand_detection_rate
+data/raw/Adjectives_1of8/Adjectives/1. loud/MVI_5177.MOV,MVI_5177.MOV,Adjectives,loud,1. loud,Adjectives/loud,0,data/keypoints/aedf13e5d8a020ee.npz,56,1662,25.0,1.0,1.0,0.8035714285714286,0.875
