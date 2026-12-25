@@ -31,6 +31,18 @@ def extract_label(folder_name):
 
     return label.strip().lower()
 
+def find_class_directory(video):
+
+    for parent in video.parents:
+
+        if parent == RAW_DATA_DIR:
+            break
+
+        if re.match(r"^\d+\.\s*", parent.name):
+            return parent
+
+    return None
+
 
 # --------------------------------------------------
 # 3. Discover video files
@@ -66,8 +78,24 @@ def create_manifest(videos):
 
     for video in videos:
 
-        class_folder = video.parent.name
-        category = video.parent.parent.name
+        relative_raw_path = video.relative_to(RAW_DATA_DIR)
+
+        # Exclude unverified extra recordings
+        if any(
+            part.lower() == "extra"
+            for part in relative_raw_path.parts[:-1]
+        ):
+            print(f"Skipping extra video: {video.name}")
+            continue
+
+        class_dir = find_class_directory(video)
+
+        if class_dir is None:
+            print(f"Skipping unrecognized path: {video}")
+            continue
+
+        class_folder = class_dir.name
+        category = class_dir.parent.name
 
         label = extract_label(class_folder)
 
@@ -83,15 +111,15 @@ def create_manifest(videos):
             "class_folder": class_folder
         })
 
+    if not records:
+        raise RuntimeError("No valid labeled videos found.")
+
     df = pd.DataFrame(records)
 
-    # Use category and label together to avoid
-    # collisions between different categories.
     df["class_key"] = (
         df["category"] + "/" + df["label"]
     )
 
-    # Sort classes by category and folder number.
     classes = (
         df[["category", "class_folder", "class_key"]]
         .drop_duplicates(subset="class_key")

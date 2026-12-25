@@ -1,11 +1,10 @@
 {
-    "5. Beautiful/extra": 0,
-    "Adjectives/loud": 1,
-    "Adjectives/quiet": 2,
-    "Adjectives/happy": 3,
-    "Adjectives/sad": 4,
-    "Adjectives/beautiful": 5,
-    "Adjectives/ugly": 6,
-    "Adjectives/deaf": 7,
-    "Adjectives/blind": 8
+    "Adjectives/loud": 0,
+    "Adjectives/quiet": 1,
+    "Adjectives/happy": 2,
+    "Adjectives/sad": 3,
+    "Adjectives/beautiful": 4,
+    "Adjectives/ugly": 5,
+    "Adjectives/deaf": 6,
+    "Adjectives/blind": 7
 }
