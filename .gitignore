@@ -53,3 +53,8 @@ Thumbs.db
 # Temporary files
 *.tmp
 *.log
+
+# Temporary smoke tests and debugging experiments
+results/**/smoke_test/
+results/**/shutdown_test/
+results/**/debug_no_aug/
