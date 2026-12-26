@@ -1,0 +1,12 @@
+{
+    "model": "transformer",
+    "fold": 1,
+    "parameters": 88712,
+    "train_samples": 71,
+    "val_samples": 18,
+    "best_epoch": 99,
+    "val_accuracy": 1.0,
+    "val_macro_f1": 1.0,
+    "val_loss": 0.001283656745149296,
+    "training_seconds": 9.024939900031313
+}

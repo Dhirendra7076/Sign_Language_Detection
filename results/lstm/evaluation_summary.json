@@ -1,0 +1,15 @@
+{
+    "model": "lstm",
+    "parameters": 88328,
+    "best_epoch": 28,
+    "validation_macro_f1": 0.4922619047619048,
+    "test_accuracy": 0.2857142857142857,
+    "macro_precision": 0.25,
+    "macro_recall": 0.3333333333333333,
+    "macro_f1": 0.23154761904761906,
+    "weighted_f1": 0.2445578231292517,
+    "correct_predictions": 4,
+    "test_samples": 14,
+    "model_latency_ms": 0.6188839999958873,
+    "device": "cuda"
+}

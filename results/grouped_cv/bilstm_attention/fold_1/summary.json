@@ -1,0 +1,12 @@
+{
+    "model": "bilstm_attention",
+    "fold": 1,
+    "parameters": 196617,
+    "train_samples": 47,
+    "val_samples": 56,
+    "best_epoch": 14,
+    "val_accuracy": 0.5892857142857143,
+    "val_macro_f1": 0.5003968253968254,
+    "val_loss": 1.2324166835336576,
+    "training_seconds": 3.1413412000983953
+}

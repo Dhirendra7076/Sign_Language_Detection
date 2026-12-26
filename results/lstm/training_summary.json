@@ -1,0 +1,19 @@
+{
+    "model": "lstm",
+    "parameters": 88328,
+    "best_epoch": 28,
+    "best_val_macro_f1": 0.4922619047619048,
+    "best_val_loss": 1.299198865890503,
+    "training_seconds": 4.256269299890846,
+    "epochs_completed": 43,
+    "device": "cuda",
+    "configuration": {
+        "model": "lstm",
+        "epochs": 100,
+        "batch_size": 16,
+        "lr": 0.001,
+        "patience": 15,
+        "seed": 42,
+        "no_augment": false
+    }
+}

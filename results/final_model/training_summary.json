@@ -1,0 +1,10 @@
+{
+    "model": "bilstm_attention",
+    "epochs": 99,
+    "training_samples": 89,
+    "parameters": 196617,
+    "training_seconds": 15.343876200029626,
+    "final_training_loss": 0.0027094030107787065,
+    "final_training_accuracy": 1.0,
+    "final_training_macro_f1": 1.0
+}

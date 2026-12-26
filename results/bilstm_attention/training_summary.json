@@ -1,0 +1,19 @@
+{
+    "model": "bilstm_attention",
+    "parameters": 196617,
+    "best_epoch": 100,
+    "best_val_macro_f1": 1.0,
+    "best_val_loss": 0.00035633888910524547,
+    "training_seconds": 10.879437800031155,
+    "epochs_completed": 100,
+    "device": "cuda",
+    "configuration": {
+        "model": "bilstm_attention",
+        "epochs": 100,
+        "batch_size": 16,
+        "lr": 0.001,
+        "patience": 15,
+        "seed": 42,
+        "no_augment": false
+    }
+}

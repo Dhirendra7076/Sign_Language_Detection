@@ -1,0 +1,4 @@
+model,parameters,best_epoch,validation_macro_f1,test_accuracy,macro_precision,macro_recall,macro_f1,weighted_f1,correct_predictions,test_samples,model_latency_ms,device
+bilstm_attention,196617,100,1.0,1.0,1.0,1.0,1.0,1.0,14,14,0.7894599996507168,cuda
+transformer,88712,62,1.0,1.0,1.0,1.0,1.0,1.0,14,14,1.250343001447618,cuda
+lstm,88328,28,0.4922619047619048,0.2857142857142857,0.25,0.3333333333333333,0.23154761904761906,0.2445578231292517,4,14,0.6188839999958873,cuda

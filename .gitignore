@@ -13,6 +13,7 @@ __pycache__/
 data/raw/
 data/keypoints/
 data/processed/
+data/processed_v2/
 
 # Dataset archives and videos
 *.zip

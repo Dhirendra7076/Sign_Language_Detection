@@ -1,0 +1,19 @@
+{
+    "model": "transformer",
+    "parameters": 88712,
+    "best_epoch": 62,
+    "best_val_macro_f1": 1.0,
+    "best_val_loss": 0.03999033197760582,
+    "training_seconds": 11.140398100018501,
+    "epochs_completed": 77,
+    "device": "cuda",
+    "configuration": {
+        "model": "transformer",
+        "epochs": 100,
+        "batch_size": 16,
+        "lr": 0.001,
+        "patience": 15,
+        "seed": 42,
+        "no_augment": false
+    }
+}

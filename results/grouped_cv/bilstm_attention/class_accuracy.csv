@@ -1,0 +1,9 @@
+label,samples,correct,accuracy
+beautiful,8,7,0.875
+blind,8,7,0.875
+deaf,8,0,0.0
+happy,21,18,0.8571428571428571
+loud,21,21,1.0
+quiet,21,2,0.09523809523809523
+sad,8,8,1.0
+ugly,8,0,0.0

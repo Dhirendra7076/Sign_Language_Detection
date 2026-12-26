@@ -1,0 +1,12 @@
+{
+    "offline_accuracy": 1.0,
+    "webcam_accuracy": 0.2127659574468085,
+    "webcam_attempts": 47,
+    "generalization_gap": 0.7872340425531915,
+    "high_confidence_errors": 37,
+    "incorrect_predictions": 37,
+    "prediction_distribution": {
+        "happy": 42,
+        "loud": 5
+    }
+}

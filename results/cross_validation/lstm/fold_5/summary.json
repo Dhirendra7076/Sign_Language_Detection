@@ -1,0 +1,12 @@
+{
+    "model": "lstm",
+    "fold": 5,
+    "parameters": 88328,
+    "train_samples": 72,
+    "val_samples": 17,
+    "best_epoch": 43,
+    "val_accuracy": 0.7058823529411765,
+    "val_macro_f1": 0.6208333333333333,
+    "val_loss": 0.9301035047888728,
+    "training_seconds": 5.100674299988896
+}

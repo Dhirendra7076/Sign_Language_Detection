@@ -1,0 +1,14 @@
+{
+    "model": "bilstm_attention",
+    "folds": 2,
+    "mean_accuracy": 0.6137917933130699,
+    "std_accuracy": 0.02450607902735563,
+    "mean_macro_f1": 0.5137102276808159,
+    "std_macro_f1": 0.01331340228399053,
+    "pooled_accuracy": 0.6116504854368932,
+    "pooled_macro_f1": 0.4948146288846527,
+    "mean_group_accuracy": 0.6388888888888888,
+    "median_best_epoch": 18.5,
+    "total_training_seconds": 7.24581960006617,
+    "signer_independence_verified": false
+}
