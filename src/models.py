@@ -266,33 +266,54 @@ class TransformerClassifier(nn.Module):
 # MODEL FACTORY
 # ==================================================
 
-def build_model(model_name, num_classes=8):
+
+def build_model(
+    model_name,
+    num_classes=8,
+    input_dim=327
+):
 
     model_name = model_name.lower()
+
+    if input_dim <= 0:
+
+        raise ValueError(
+            "Input dimension must be positive."
+        )
+
+    if num_classes <= 0:
+
+        raise ValueError(
+            "Number of classes must be positive."
+        )
 
     if model_name == "lstm":
 
         return LSTMClassifier(
+            input_dim=input_dim,
             num_classes=num_classes
         )
 
     elif model_name == "bilstm_attention":
 
         return BiLSTMAttentionClassifier(
+            input_dim=input_dim,
             num_classes=num_classes
         )
 
     elif model_name == "transformer":
 
         return TransformerClassifier(
+            input_dim=input_dim,
             num_classes=num_classes
         )
 
     else:
 
         raise ValueError(
-            f"Unknown model: {model_name}"
+            f"Unknown model architecture: {model_name}"
         )
+
 
 
 def count_parameters(model):
