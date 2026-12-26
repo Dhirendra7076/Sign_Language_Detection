@@ -1,0 +1,3 @@
+experiment,model,feature_config,feature_dim,augmentation,fold,parameters,train_samples,val_samples,best_epoch,epochs_completed,val_accuracy,val_macro_f1,val_loss,training_seconds,seed
+v2_c,bilstm_attention,v2_c,521,basic,1,209033,47,56,13,28,0.7678571428571429,0.6035729503471439,1.1521368955057127,8.690277400193736,43
+v2_c,bilstm_attention,v2_c,521,basic,2,209033,56,47,14,29,0.851063829787234,0.7242424242424242,1.102778689715679,9.871530000120401,44

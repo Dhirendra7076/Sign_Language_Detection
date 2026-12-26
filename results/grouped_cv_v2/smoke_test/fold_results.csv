@@ -1,0 +1,3 @@
+experiment,model,feature_config,feature_dim,augmentation,fold,parameters,train_samples,val_samples,best_epoch,epochs_completed,val_accuracy,val_macro_f1,val_loss,training_seconds,seed
+smoke_test,bilstm_attention,v2_c,521,full,1,209033,47,56,2,2,0.5892857142857143,0.29933504933504934,1.5105658627249177,1.2799838001374155,43
+smoke_test,bilstm_attention,v2_c,521,full,2,209033,56,47,2,2,0.5106382978723404,0.31830495356037153,1.7461086695706998,1.0235878000967205,44

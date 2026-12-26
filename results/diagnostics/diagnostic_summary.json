@@ -1,9 +1,9 @@
 {
     "mode": "training",
     "passes": 0,
-    "warnings": 9,
+    "warnings": 11,
     "errors": 0,
-    "information": 13,
+    "information": 15,
     "findings": [
         {
             "level": "INFO",
@@ -94,6 +94,26 @@
             "level": "WARN",
             "check": "Overfitting indicators",
             "message": "grouped_cv\\bilstm_attention\\fold_2: final accuracy gap=38.30%, validation loss ratio=1.56"
+        },
+        {
+            "level": "WARN",
+            "check": "Overfitting indicators",
+            "message": "grouped_cv_v2\\control_no_aug\\fold_1: final accuracy gap=25.76%, validation loss ratio=1.21"
+        },
+        {
+            "level": "WARN",
+            "check": "Overfitting indicators",
+            "message": "grouped_cv_v2\\control_no_aug\\fold_2: final accuracy gap=36.17%, validation loss ratio=1.54"
+        },
+        {
+            "level": "INFO",
+            "check": "Overfitting indicators",
+            "message": "grouped_cv_v2\\smoke_test\\fold_1: final accuracy gap=-22.76%, validation loss ratio=1.00"
+        },
+        {
+            "level": "INFO",
+            "check": "Overfitting indicators",
+            "message": "grouped_cv_v2\\smoke_test\\fold_2: final accuracy gap=-18.92%, validation loss ratio=1.00"
         },
         {
             "level": "WARN",

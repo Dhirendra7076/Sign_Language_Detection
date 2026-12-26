@@ -1,0 +1,18 @@
+{
+    "experiment": "smoke_test",
+    "model": "bilstm_attention",
+    "feature_config": "v2_c",
+    "feature_dim": 521,
+    "augmentation": "full",
+    "fold": 2,
+    "parameters": 209033,
+    "train_samples": 56,
+    "val_samples": 47,
+    "best_epoch": 2,
+    "epochs_completed": 2,
+    "val_accuracy": 0.5106382978723404,
+    "val_macro_f1": 0.31830495356037153,
+    "val_loss": 1.7461086695706998,
+    "training_seconds": 1.0235878000967205,
+    "seed": 44
+}

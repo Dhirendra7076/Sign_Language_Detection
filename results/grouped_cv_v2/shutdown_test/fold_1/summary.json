@@ -1,0 +1,18 @@
+{
+    "experiment": "shutdown_test",
+    "model": "bilstm_attention",
+    "feature_config": "v2_a",
+    "feature_dim": 411,
+    "augmentation": "basic",
+    "fold": 1,
+    "parameters": 201993,
+    "train_samples": 47,
+    "val_samples": 56,
+    "best_epoch": 1,
+    "epochs_completed": 2,
+    "val_accuracy": 0.5,
+    "val_macro_f1": 0.2777777777777778,
+    "val_loss": 1.7447346101145083,
+    "training_seconds": 0.9123395001515746,
+    "seed": 43
+}

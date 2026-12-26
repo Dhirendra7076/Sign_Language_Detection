@@ -1,0 +1,9 @@
+,loud,quiet,happy,sad,beautiful,ugly,deaf,blind
+loud,21,0,0,0,0,0,0,0
+quiet,1,4,0,0,8,0,2,6
+happy,3,0,18,0,0,0,0,0
+sad,0,0,0,8,0,0,0,0
+beautiful,0,2,0,0,6,0,0,0
+ugly,0,2,0,0,1,0,4,1
+deaf,0,0,0,0,6,0,0,2
+blind,0,2,0,0,0,0,0,6

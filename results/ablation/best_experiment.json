@@ -1,0 +1,10 @@
+{
+    "experiment": "v2_e",
+    "feature_config": "v2_c",
+    "augmentation": "full",
+    "feature_dim": 521,
+    "pooled_accuracy": 0.8349514563106796,
+    "pooled_macro_f1": 0.7308750871890258,
+    "accuracy_gain_pp": 22.330097087378643,
+    "macro_f1_gain_pp": 23.60604583043731
+}

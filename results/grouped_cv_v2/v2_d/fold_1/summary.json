@@ -1,0 +1,18 @@
+{
+    "experiment": "v2_d",
+    "model": "bilstm_attention",
+    "feature_config": "v2_c",
+    "feature_dim": 521,
+    "augmentation": "dropout",
+    "fold": 1,
+    "parameters": 209033,
+    "train_samples": 47,
+    "val_samples": 56,
+    "best_epoch": 23,
+    "epochs_completed": 38,
+    "val_accuracy": 0.8571428571428571,
+    "val_macro_f1": 0.7154040404040404,
+    "val_loss": 0.9089854072334684,
+    "training_seconds": 11.468806500080973,
+    "seed": 43
+}

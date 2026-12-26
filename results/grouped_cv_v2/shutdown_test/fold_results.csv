@@ -1,0 +1,3 @@
+experiment,model,feature_config,feature_dim,augmentation,fold,parameters,train_samples,val_samples,best_epoch,epochs_completed,val_accuracy,val_macro_f1,val_loss,training_seconds,seed
+shutdown_test,bilstm_attention,v2_a,411,basic,1,201993,47,56,1,2,0.5,0.2777777777777778,1.7447346101145083,0.9123395001515746,43
+shutdown_test,bilstm_attention,v2_a,411,basic,2,201993,56,47,2,2,0.6382978723404256,0.41993464052287577,1.6888983799701422,0.9625349000561982,44
